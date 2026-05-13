@@ -1,0 +1,401 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    src: url(../assets/fonts/Lato-Regular.ttf);
+}
+
+
+.navbar{
+    position: fixed;
+    width: 100%;
+    display: flex;
+}
+
+.navbar__left{
+    
+    color: #fff;
+    background-color: #000;
+    width: 100%;
+    height: ;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+
+}
+
+.navbar__text{
+    padding: 12px 24px;
+    display: block;
+    color: #fff;
+    background-color: #000;
+    text-decoration: none;
+}
+
+.navbar__text:hover{
+    color:#000;
+    background-color: #ccc;
+}
+
+.navbar--text1:hover{
+    color: #fff;
+    background-color: #f44336 ; 
+}
+
+.home{
+    width: auto;
+    height: 650px;
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(../assets/images/ny.jpg);
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    text-align: center;
+}
+
+.home__text{
+    color: #fff;
+}
+
+.home__texth3{
+    margin: 10px 0;
+    font-size: 23px;
+}
+
+.home__textp{
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    margin: 15px 0;
+}
+
+.band{
+    max-width: 800px;
+    width: 100%;
+    height: auto;
+    padding: 64px 16px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.band__h2{
+    width: auto;
+    height: 25px;
+    margin: 10px 0;
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.band__p{
+    width: auto;
+    height: 22.500px;
+    margin: 15px  0;
+    opacity: 0.60;
+    font-size: 15px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.band__p2{
+    width: auto;
+    height: 135px;
+    margin: 15px 0;
+
+    font-size: 15px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    text-align: justify;
+    
+}
+
+.band__images{
+    padding: 32px 0;
+    display: flex;
+}
+.band__images1{
+    width: 255.998px;
+    height: 222.078px;
+}
+
+.band__imagesp{
+    margin: 15px 0;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    text-align: center;
+}
+
+
+.band__img{
+    width: 153.578px;
+    height: 153.578px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+}
+
+.tour{
+    width: 100%;
+    height: 846.266px;
+    color: #fff;
+    background-color: #000;
+}
+
+.tour__text{
+    max-width: 800px;
+    height: 718.266px;
+    padding: 64px 16px;
+    margin: 0 275.500px;
+    
+}
+
+.tour__texth2{
+    margin: 10px 0;
+    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.tour__textp{
+    margin: 15px 0;
+    text-align: center;
+    opacity: 0.60;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+}
+
+.tour__ul{
+    color: #757575;
+    background-color: #fff;
+    border:1px solid #ccc
+}
+
+.tour__li1{
+    padding: 8px 16px;
+    border-bottom: 1px solid #ddd;
+    font-family: "Lato",sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.tour__li1s{
+    padding: 0 8px;
+    margin-left: 16px;
+    color: #fff;
+    background-color: #f44336;
+}
+
+.tour__li2s{
+    color: #fff;
+    background-color: #000;
+    margin-right: 16px;
+    padding: 0 8px;
+    border-radius: 50%;
+}
+
+.cards{
+    width: 800px;
+    height: 468.772px;
+    margin: 0 -16px;
+    padding: 32px 8px;
+    display: flex;
+}
+
+.cards__1{
+    width: 261.331px;
+    height: 388.766px;
+    padding: 0 8px ;
+    margin-bottom: 16px ;
+}
+
+.cards__1images{
+    width: 245.328px;
+    height: 183.984px;
+}
+
+.cards__1text{
+    width: 245.331px;
+    height: 204.784px;
+    padding: 0.15px 16px ;
+    color: #000;
+    background-color: #fff;
+}
+
+.cards__1p{
+    width: 213.328px;
+    height: 22.500px;
+    margin: 15px 0;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+.cards__p{
+    width: 213.328px;
+    height: 22.500px;
+    margin: 15px 0;
+    opacity: 0.60;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.cards__p2{
+    width: 213.331px;
+    height: 45px;
+    margin: 15px 0;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+
+.cards__bttn{
+    width: 107.705px;
+    height: 38.500px;
+    padding: 8px 16px ;
+    margin-bottom: 16px;
+    border: 0px;
+    color: #fff;
+    background-color: #000;
+}
+
+.cards__bttn:hover{
+    color: #000;
+    background-color: #ccc;
+}
+
+.contact{
+    max-width: 800px;
+    height: 459px;
+    padding: 64px 16px;
+    margin: 0 275.500px;
+}
+
+.contact__h2{
+    width: 768px;
+    height: 45px;
+    margin: 10px 0;
+    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.contact__p{
+    width: 768px;
+    height: 22.500px;
+    margin: 15px 0;
+    opacity: 0.60;
+    text-align: center;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.info{
+    width: auto;
+    height: 223.500px;
+    padding: 32px 0;
+    display: flex;
+   
+}
+
+.info__left{
+    width: 383.990px;
+    height: 81px;
+    margin-bottom: 16px;
+    font-family: "Lato", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.info__icon{
+    width: 30px;
+    height: 18px;
+    display: inline-block;
+}
+
+.info__right{
+    width: 383.990px;
+    height: 159.500px;
+}
+
+.form{
+    width: 383.990px;
+    height: 89px;
+}
+
+.form__text{
+    width: 415.984px;
+    height: 40.500px;
+    padding: 0 8px;
+    margin: 0 -16px 8px -16px;
+    display: flex;
+}
+
+.form__text1{
+    width: 199.990px;
+    height: 40.500px;
+    padding: 0 8px;
+}
+
+.name{
+    width: 183.990px;
+    height: 40.500px;
+    padding: 8px 8px;
+    border: 1px solid #ccc;
+}
+
+.message{
+    width: 383.990px;
+    height: 40.500px;
+    padding: 8px 8px;
+    border: 1px solid #ccc;
+}
+
+.form__bttn{
+    width: 71.313px;
+    height: 38.500px;
+    padding: 8px 16px;
+    margin: 16px 0;
+    border:0px;
+    color: #fff;
+    background-color: #000;
+    text-align: center;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.form__bttn:hover{
+    color: #000;
+    background-color: #ccc;
+}
+
+.endmap{
+    max-width: 100%;
+    width: 100% ;
+    height: auto;
+}
